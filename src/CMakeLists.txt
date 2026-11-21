@@ -8,11 +8,11 @@
 #   $<BUILD_INTERFACE:${CMAKE_SOURCE_DIR}/include>
 #   $<INSTALL_INTERFACE:include>
 # )
-# ament_target_dependencies(eduard-object-detection-sensor-plugin
-#   "gazebo_dev"
-#   "rclcpp"
-#   "gazebo_ros"
-#   "geometry_msgs"
+# target_link_libraries(eduard-object-detection-sensor-plugin
+#   gazebo_dev
+#   rclcpp::rclcpp
+#   gazebo_ros
+#   geometry_msgs
 # )
 
 # Eduard Model Plugin
@@ -37,9 +37,9 @@ target_link_libraries(eduard-model-plugin
   gz-sim::gz-sim
   gz-plugin::register
 )
-ament_target_dependencies(eduard-model-plugin
-  "rclcpp"
-  "edu_robot"
+target_link_libraries(eduard-model-plugin
+  rclcpp::rclcpp
+  edu_robot::edu_robot
 )
 
 # Eduart Motor Plugin
@@ -55,8 +55,8 @@ target_link_libraries(eduard-motor-plugin
   gz-sim::gz-sim
   gz-plugin::register
 )
-ament_target_dependencies(eduard-motor-plugin
-  "edu_robot"
+target_link_libraries(eduard-motor-plugin
+  edu_robot::edu_robot
 )
 
 # Collision Avoidance Lidar
@@ -66,14 +66,14 @@ add_executable(collision_avoidance_lidar_node
 target_link_libraries(collision_avoidance_lidar_node
 
 )
-ament_target_dependencies(collision_avoidance_lidar_node
-  "rclcpp"
-  "geometry_msgs"
-  "sensor_msgs"
-  "tf2"
-  "tf2_ros"
-  "tf2_sensor_msgs"
-  "laser_geometry"
+target_link_libraries(collision_avoidance_lidar_node
+  rclcpp::rclcpp
+  geometry_msgs::geometry_msgs
+  sensor_msgs::sensor_msgs
+  tf2::tf2
+  tf2_ros::tf2_ros
+  tf2_sensor_msgs::tf2_sensor_msgs
+  laser_geometry::laser_geometry
 )
 
 # Export Pose Plugin
@@ -89,7 +89,7 @@ target_link_libraries(model-pose-exporter-plugin
   gz-sim::gz-sim
   gz-plugin::register
 )
-ament_target_dependencies(model-pose-exporter-plugin
+target_link_libraries(model-pose-exporter-plugin
 )
 
 # Lighting Plugin
@@ -105,6 +105,6 @@ target_link_libraries(gazebo-lighting-plugin
   gz-sim::gz-sim
   gz-plugin::register
 )
-ament_target_dependencies(gazebo-lighting-plugin
-  "edu_robot"
+target_link_libraries(gazebo-lighting-plugin
+  edu_robot::edu_robot
 )

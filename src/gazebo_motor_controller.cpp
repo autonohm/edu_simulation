@@ -1,7 +1,5 @@
 #include "edu_simulation/gazebo_motor_controller.hpp"
 
-#include <gz/msgs.hh>
-
 namespace eduart {
 namespace simulation {
 

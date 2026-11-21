@@ -9,6 +9,7 @@
 #include <edu_robot/algorithm/low_pass_filter.hpp>
 
 #include <gz/transport.hh>
+#include <gz/msgs.hh>
 
 namespace eduart {
 namespace simulation {
