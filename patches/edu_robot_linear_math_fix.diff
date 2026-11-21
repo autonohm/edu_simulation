@@ -1,0 +1,26 @@
+diff --git a/include/edu_robot/hardware/can_gateway/sensor_virtual_range_adapter.hpp b/include/edu_robot/hardware/can_gateway/sensor_virtual_range_adapter.hpp
+index 1ae1c2b..8809521 100644
+--- a/include/edu_robot/hardware/can_gateway/sensor_virtual_range_adapter.hpp
++++ b/include/edu_robot/hardware/can_gateway/sensor_virtual_range_adapter.hpp
+@@ -8,7 +8,7 @@
+ #include <edu_robot/sensor_range.hpp>
+ #include "edu_robot/hardware/can_gateway/sensor_virtual_range.hpp"
+ 
+-#include <tf2/LinearMath/Transform.h>
++#include <tf2/LinearMath/Transform.hpp>
+ 
+ #include <memory>
+ 
+diff --git a/src/lib/hardware/can_gateway/hardware_component_factory.cpp b/src/lib/hardware/can_gateway/hardware_component_factory.cpp
+index 5837233..5664c71 100644
+--- a/src/lib/hardware/can_gateway/hardware_component_factory.cpp
++++ b/src/lib/hardware/can_gateway/hardware_component_factory.cpp
+@@ -19,7 +19,7 @@
+ #include <rclcpp/node.hpp>
+ #include <rclcpp/logging.hpp>
+ 
+-#include <tf2/LinearMath/Matrix3x3.h>
++#include <tf2/LinearMath/Matrix3x3.hpp>
+ 
+ #include <memory>
+ #include <stdexcept>
