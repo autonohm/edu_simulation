@@ -43,12 +43,19 @@ Before compiling and installing the simulation it is required to clone this repo
 
 ```bash
 cd ~/<your ros2 workspace>/src
-git clone https://github.com/EduArt-Robotik/edu_robot.git
+git clone https://github.com/EduArt-Robotik/edu_robot.git -b release_candidate/1_1_0 --recursive
 git clone https://github.com/EduArt-Robotik/edu_robot_control.git
 git clone https://github.com/EduArt-Robotik/edu_simulation.git
 cd ..
 ```
+For ROS 2 Lyrical, check out the pull request that adds the `edu_robot_control` port for Lyrical:
 
+```bash
+cd edu_robot_control
+git fetch origin pull/37/head:ros2-lyrical
+git checkout ros2-lyrical
+cd ../..
+```
 To be able to compile the cloned repositories following packages must be installed. First the Gazebo Harmonic 
 
 ```bash
@@ -63,13 +70,13 @@ and
 
 ```bash
 sudo apt install -y \
-  ros-jazzy-hardware-interface \
-  ros-jazzy-laser-geometry \
-  ros-jazzy-gz-sim-vendor \
-  ros-jazzy-ros-gz-bridge \
-  ros-jazzy-ros-gz-sim \
-  ros-jazzy-xacro \
-  ros-jazzy-rviz2
+  ros-lyrical-hardware-interface \
+  ros-lyrical-laser-geometry \
+  ros-lyrical-gz-sim-vendor \
+  ros-lyrical-ros-gz-bridge \
+  ros-lyrical-ros-gz-sim \
+  ros-lyrical-xacro \
+  ros-lyrical-rviz2
 ```
 
 ### Compiling
